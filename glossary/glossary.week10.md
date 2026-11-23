@@ -1,6 +1,6 @@
 # BI279 Glossary
 
-## Week 10: Sex chromosomes; recombination; mapping
+## Week 10: Sex effects; sex chromosomes
 
 - **Complementation Analysis (Test)**: Crosses used to determine if two independent mutations causing a similar phenotype are alleles of the same gene.
 - **Complementation**: Occurs when crossing two homozygous mutants yields a wild-type phenotype in the F1 progeny, indicating the mutations are in different genes.

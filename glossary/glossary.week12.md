@@ -1,7 +1,26 @@
 # BI279 Glossary
 
-## Week 12: Cancer; meiotic drive
+## Week 12: Chromosomal abnormalities; cancer; meiotic drive
 
+- **Aneuploidy:** An organism gains or loses one or more chromosomes but not a complete set.
+- **Monosomy:** The loss of one chromosome from an otherwise diploid genome (2n - 1).
+- **Trisomy:** The gain of one extraneous chromosome (2n + 1).
+- **Euploid:** An individual with the appropriate number of chromosomes for their species (e.g., 22 pairs of autosomes and one pair of sex chromosomes in humans).
+- **Polyploidy:** The condition where more than two haploid sets of chromosomes are present (e.g., triploid, tetraploid).
+- **Nondisjunction:** The failure of paired homologous chromosomes or sister chromatids to properly separate and migrate during meiosis (or mitosis).
+- **Chromosomal aberrations (or mutations):** Changes that delete, add, or rearrange substantial portions of one or more chromosomes.
+- **Cri-du-chat syndrome (Segmental deletion):** A syndrome resulting from the deletion of most of the small arm of chromosome 5, causing nervous system abnormalities and identifiable physical features.
+- **Deletion (Deficiency):** A break in a chromosome resulting in a missing piece or portion of it being lost.
+- **Duplication:** Any part of the genetic material is present more than once in the genome.
+- **Inversion (Chromosome inversion):** A structural variation where a segment of a chromosome is turned around 180 degrees within the chromosome.
+- **Paracentric inversion:** An inversion where the centromere is *not* part of the rearranged chromosome segment.
+- **Pericentric inversion:** An inversion where the centromere *is* part of the inverted segment.
+- **Translocation:** The movement of a chromosomal segment to a new location in the genome, or when a segment breaks and reattaches to a different, nonhomologous chromosome.
+- **Reciprocal translocation:** An exchange of segments between two nonhomologous chromosomes resulting in a rearrangement but no gain or loss of genetic information.
+- **Balancer chromosome:** Essential genetic tools used to maintain recessive deleterious mutations in stable stocks and prevent meiotic recombination.
+- **Inversion breakpoints:** Chromosomal regions on balancers that prevent the recovery of recombinant chromosomes by inhibiting synapsis and producing aneuploid gametes upon single crossover.
+
+- **Syntenic** (noun: **synteny**): A term describing genes located on the same chromosome, regardless of whether they are completely or partially linked.
 - **Oncogenesis**: The process by which cancer forms, typically beginning when one cell starts to proliferate faster than surrounding healthy tissue.
 - **Tumor**: A mass of cells that grows much faster than surrounding healthy tissue.
 - **Benign Tumor**: A tumor that stays localized to its original location, contained by an extracellular matrix capsule, and does not metastasize.
@@ -22,4 +41,3 @@
 - **Histone Methyltransferases (HMTs)**: Enzymes that catalyze the transfer of methyl groups to selected lysine or arginine side chains in histone tails, with varied effects on transcription.
 - **Segregation Distortion**: A deviation from Mendel's Rule of Equal Segregation, in which an allele or gene (often called a meiotic drive allele or a selfish gene) is able to manipulate the meiotic process to increase its representation among the resulting gametes above the level predicted by Mendelian inheritance (50%).
 - **Meiotic Drive**: Genes that violate Mendel's rules of equal segregation.
-- **Oxitec**: The biotech firm that engineered genetically modified mosquitoes for open-air tests in the U.S. in an effort to curb their numbers and halt disease spread.
