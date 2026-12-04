@@ -1,6 +1,6 @@
 # BI279 Glossary
 
-## Week 12: Chromosomal abnormalities; cancer; meiotic drive
+## Week 12: Chromosomal abnormalities; cancer; meiotic drive; GMOs
 
 - **Aneuploidy:** An organism gains or loses one or more chromosomes but not a complete set.
 - **Monosomy:** The loss of one chromosome from an otherwise diploid genome (2n - 1).
@@ -9,7 +9,10 @@
 - **Polyploidy:** The condition where more than two haploid sets of chromosomes are present (e.g., triploid, tetraploid).
 - **Nondisjunction:** The failure of paired homologous chromosomes or sister chromatids to properly separate and migrate during meiosis (or mitosis).
 - **Chromosomal aberrations (or mutations):** Changes that delete, add, or rearrange substantial portions of one or more chromosomes.
+- **Metacentric chromosome**: A chromosome whose centromere is located at or near the middle, dividing it into two arms of roughly equal length.
+- **Acrocentric chromosome**: A chromosome whose centromere is located close to one end, dividing it into one very short arm (p arm) and one much longer arm (q arm).
 - **Cri-du-chat syndrome (Segmental deletion):** A syndrome resulting from the deletion of most of the small arm of chromosome 5, causing nervous system abnormalities and identifiable physical features.
+- **Down syndrome (Trisomy 21)**: A human autosomal aneuploidy characterized by the presence of an extra copy of chromosome 21 (karyotype 47, +21), most commonly caused by nondisjunction during meiosis. Because chromosome 21 carries the fewest genes of any autosome, it is the most common viable autosomal trisomy in humans.
 - **Deletion (Deficiency):** A break in a chromosome resulting in a missing piece or portion of it being lost.
 - **Duplication:** Any part of the genetic material is present more than once in the genome.
 - **Inversion (Chromosome inversion):** A structural variation where a segment of a chromosome is turned around 180 degrees within the chromosome.
@@ -19,8 +22,11 @@
 - **Reciprocal translocation:** An exchange of segments between two nonhomologous chromosomes resulting in a rearrangement but no gain or loss of genetic information.
 - **Balancer chromosome:** Essential genetic tools used to maintain recessive deleterious mutations in stable stocks and prevent meiotic recombination.
 - **Inversion breakpoints:** Chromosomal regions on balancers that prevent the recovery of recombinant chromosomes by inhibiting synapsis and producing aneuploid gametes upon single crossover.
-
+- **Autotetraploidy**: A form of polyploidy in which a cell or organism possesses four complete sets of chromosomes (4n) all derived from the same species, typically arising from whole-genome doubling (such as a failure of cytokinesis during mitosis) or the fusion of two unreduced diploid gametes.
+- **Diploidization**: The evolutionary process by which a polyploid genome gradually returns to a diploid-like state over time through chromosomal rearrangements, sequence divergence, and the loss or silencing of duplicate genes, ultimately restoring standard paired chromosome segregation during meiosis.
+- **Supergene**: A tightly linked cluster of neighboring genes that are inherited together as a single functional unit, often maintained by a chromosomal inversion that suppresses recombination among the loci and keeps co-adapted allele combinations intact across generations.
 - **Syntenic** (noun: **synteny**): A term describing genes located on the same chromosome, regardless of whether they are completely or partially linked.
+- **Supernumerary chromosomes (B chromosomes)**: Extra, non-essential chromosomes found in some individuals of a species in addition to the standard chromosome complement (A chromosomes). Often largely heterochromatic and varying in number among individuals, they do not pair with A chromosomes during meiosis and frequently persist in populations through non-Mendelian transmission mechanisms (meiotic drive).
 - **Oncogenesis**: The process by which cancer forms, typically beginning when one cell starts to proliferate faster than surrounding healthy tissue.
 - **Tumor**: A mass of cells that grows much faster than surrounding healthy tissue.
 - **Benign Tumor**: A tumor that stays localized to its original location, contained by an extracellular matrix capsule, and does not metastasize.
@@ -29,15 +35,16 @@
 - **Proto-oncogene**: Genes that are positive regulators of the cell cycle, signaling for the cell to divide when conditions are appropriate.
 - **Oncogene**: A gene resulting from a gain of function mutation in a proto-oncogene, causing the cell to divide uncontrollably regardless of whether conditions are appropriate.
 - **Tumor Suppressor**: Genes/proteins that are negative regulators of the cell cycle, ensuring genome integrity by acting at checkpoints or repairing DNA.
-- **p53**: A critical tumor suppressor protein that acts as a transcription factor to activate DNA repair, cell cycle arrest, apoptosis, or senescence in response to DNA damage.
-- **Apoptosis**: A controlled form of cell death that p53 can promote when a cell sustains high levels of DNA damage.
 - **Two-hit hypothesis**: The idea that two mutations (one in each allele) are typically required in a single cell to inactivate a tumor suppressor gene and initiate cancer progression.
 - **Sporadic Cancers**: Cancers that occur randomly in individuals with no family history of the disease, requiring all necessary mutations (hits) to be somatic.
 - **Familial Cancers**: Cancers where individuals inherit a germline disease-associated variant in a tumor suppressor gene, giving every cell a head start toward oncogenesis.
-- **Genomic Instability**: The rapid accumulation of mutations, often driven by rapid cell division or failure of DNA repair pathways, increasing the likelihood of acquiring additional oncogenic mutations.
+- **Chromothripsis**: The breakage of a chromosome into many pieces, incorrectly reassembled with extensive rearrangements. Chromothripsis is most frequently observed in cancer genomes, where it can create oncogenic fusion genes, or generate extrachromosomal circular DNA (double minutes) that amplify oncogenes.
+- **Double Minute (dmin) Chromosomes**: Extrachromosomal circular DNAs that lack centromeres and telomeres, most commonly observed in cancer cells. Because they lack centromeres, they segregate unevenly during mitosis, enabling cells to rapidly amplify and maintain high copy numbers of oncogenes or drug-resistance genes.
 - **Epigenetic Silencing**: The transcriptional inactivation of genes through epigenetic mechanisms, such as modification of histones or hypermethylation of DNA.
 - **DNA Methylation**: The covalent modification of cytosines (typically at CpG sites) in DNA, which is usually associated with decreased transcription of nearby genes.
 - **Histone Acetylation**: The addition of acetyl groups to lysine residues in histone tails by Histone Acetyl Transferases (HATs), which is associated with active transcription by loosening chromatin structure.
 - **Histone Methyltransferases (HMTs)**: Enzymes that catalyze the transfer of methyl groups to selected lysine or arginine side chains in histone tails, with varied effects on transcription.
 - **Segregation Distortion**: A deviation from Mendel's Rule of Equal Segregation, in which an allele or gene (often called a meiotic drive allele or a selfish gene) is able to manipulate the meiotic process to increase its representation among the resulting gametes above the level predicted by Mendelian inheritance (50%).
-- **Meiotic Drive**: Genes that violate Mendel's rules of equal segregation.
+- **Meiotic Drive**: Genes or chromosomes that violate Mendel's rules of equal segregation.
+- **Gene Drive:** A strategy of genetic engineering designed to increase the chances that a specific allele (or transgene) is inherited by a majority of an individual's offspring, enabling the allele to spread rapidly through a population and violating Mendel's rules of equal segregation.
+- **Genetically Modified Organisms (GMOs):** Organisms created by transforming cells with recombinant DNA, containing transgenes that impart new traits that may originate from another organism.
